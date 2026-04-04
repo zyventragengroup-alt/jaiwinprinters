@@ -6,7 +6,7 @@
 
   <!-- ═══ HOMEPAGE ═══ -->
   <url>
-    <loc>https://jaiwinprinters.com/</loc>
+    <loc>https://jaiwinprinters.vercel.app/</loc>
     <lastmod>2026-04-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -14,7 +14,7 @@
 
   <!-- ═══ SERVICES SECTION ═══ -->
   <url>
-    <loc>https://jaiwinprinters.com/#services</loc>
+    <loc>https://jaiwinprinters.vercel.app/#services</loc>
     <lastmod>2026-04-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -22,7 +22,7 @@
 
   <!-- ═══ GARMENTS SECTION ═══ -->
   <url>
-    <loc>https://jaiwinprinters.com/#garments</loc>
+    <loc>https://jaiwinprinters.vercel.app/#garments</loc>
     <lastmod>2026-04-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -30,7 +30,7 @@
 
   <!-- ═══ GALLERY SECTION ═══ -->
   <url>
-    <loc>https://jaiwinprinters.com/#gallery</loc>
+    <loc>https://jaiwinprinters.vercel.app/#gallery</loc>
     <lastmod>2026-04-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -38,7 +38,7 @@
 
   <!-- ═══ WHY US SECTION ═══ -->
   <url>
-    <loc>https://jaiwinprinters.com/#why</loc>
+    <loc>https://jaiwinprinters.vercel.app/#why</loc>
     <lastmod>2026-04-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -46,7 +46,7 @@
 
   <!-- ═══ ABOUT / FOUNDER SECTION ═══ -->
   <url>
-    <loc>https://jaiwinprinters.com/#founder</loc>
+    <loc>https://jaiwinprinters.vercel.app/#founder</loc>
     <lastmod>2026-04-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
@@ -54,7 +54,7 @@
 
   <!-- ═══ CONTACT SECTION ═══ -->
   <url>
-    <loc>https://jaiwinprinters.com/#contact</loc>
+    <loc>https://jaiwinprinters.vercel.app/#contact</loc>
     <lastmod>2026-04-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
