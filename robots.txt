@@ -5,4 +5,4 @@ User-agent: *
 Allow: /
 
 # Sitemap location
-Sitemap: https://jaiwinprinters.com/sitemap.xml
+Sitemap: https://jaiwinprinters.vercel.app/sitemap.xml
