@@ -1,0 +1,8 @@
+# robots.txt — JAIWIN PRINTERS
+# https://jaiwinprinters.com
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://jaiwinprinters.com/sitemap.xml
